@@ -31,7 +31,7 @@
     "canvacord": "^6.0.4",
     "canvas": "^3.2.3",
     "capture-console": "^1.0.2",
-    "chalk": "^5.6.2",
+    "chalk": "^6.0.1",
     "dirty-json": "^0.9.2",
     "discord-api-types": "^0.38.49",
     "discord-cross-hosting": "^2.4.0",
