@@ -38,7 +38,7 @@ Two servers join when the same person runs the same command in both within thirt
 is the whole security model, and it means nothing can be linked unilaterally.
 
 - **Ban appeals** in a partner server, since a banned member cannot post where they were banned.
-  One private thread per ban, dossier included, staff only.
+  One private thread per ban, with its dossier, for staff only.
 - **Role syncing** across a pool of servers, adopting existing roles rather than duplicating
   them, with differently named roles attachable to one group.
 - **Synced moderation**, off by default, carrying an action to every consenting partner with each
