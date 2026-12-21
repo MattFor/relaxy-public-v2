@@ -6,3 +6,4 @@ src/Config/Env.js
 types/Config.d.ts
 
 package-lock.json
+*.md
