@@ -6,6 +6,8 @@
 
 A partially redacted, read-only mirror of the Relaxy! Discord bot, published as a showcase that cannot run.
 
+![Rank cards, a welcome card and a goodbye card that the bot draws, the list of its 162 commands, and the code of the level rewards](docs/images/showcase.png)
+
 ## Features
 
 Relaxy! is a sharded bot covering moderation, levelling, an economy, music, image generation, tickets, welcome cards and
